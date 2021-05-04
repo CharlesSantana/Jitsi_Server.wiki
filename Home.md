@@ -1,2 +1,5 @@
-Welcome to the Jitsi_Server wiki!
+Bem Vindo...
+Apesar de termos muitas aplicacoes on-line, procurei verificar como poderia implementar uma forma e comunicar as pessoas dentro da propria estutura da empresa sem precisar o recurso da intenet.
+Obrigado e Seja Bem vindo.
+
 O inicio...
