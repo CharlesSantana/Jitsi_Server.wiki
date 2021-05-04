@@ -17,12 +17,19 @@ Posteriormente, você configurará o Fail2Ban para funcionar com Prosódia (cons
 Neste momento iremos definir e habilitar firewall (UFW):
 
 **sudo apt install -y ufw**
+
 **sudo ufw allow OpenSSH**
+
 **sudo ufw allow http**
+
 **sudo ufw allow https**
+
 **sudo ufw allow in 10000:20000/udp**
+
 **sudo ufw allow 5222/tcp**
+
 **sudo ufw allow 5269/tcp**
+
 **sudo ufw enable**
 
 
